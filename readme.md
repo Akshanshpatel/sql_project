@@ -1,16 +1,16 @@
 # Netflix Movies and TV Shows Data Analysis using SQL
 
-![](https://github.com/najirh/netflix_sql_project/blob/main/logo.jpg)
+![](logo.jpg)
 
 ## Overview
 This project involves a comprehensive analysis of Netflix's movies and TV shows data using SQL. The goal is to extract valuable insights and answer various business questions based on the dataset. The following README provides a detailed account of the project's objectives, business problems, solutions, findings, and conclusions.
 
 ## Objectives
 
-- Analyze the distribution of content types (movies vs TV shows).
-- Identify the most common ratings for movies and TV shows.
-- List and analyze content based on release years, countries, and durations.
-- Explore and categorize content based on specific criteria and keywords.
+- Analyze the distribution, growth, and release trends of Movies and TV Shows on Netflix.
+- Identify key contributors to Netflix content, including top countries, directors, and actors.
+- Examine content characteristics such as ratings, maturity levels, genres, and movie durations.
+- Detect multi-genre titles and content added to Netflix significantly after initial release.
 
 ## Dataset
 
@@ -41,77 +41,78 @@ CREATE TABLE netflix
 
 ## Problems and Solutions
 
-### 1. Count the Number of Movies vs TV Shows
+### 1. What is the distribution of Movies vs TV Shows on Netflix?
 ![Q1 Output](screenshots/1.png)
+
 
 ---
 
-### 2. Find the Most Common Rating for Movies and TV Shows
+### 2. Which countries produce the most Netflix content?
 ![Q2 Output](screenshots/2.png)
 
 ---
 
-### 3. List All Movies Released in a Specific Year
+### 3. How many titles are released each year?
 ![Q3 Output](screenshots/3.png)
 
 ---
 
-### 4. Find the Top 5 Countries with the Most Content
+### 4. What are the most common content ratings on Netflix?
 ![Q4 Output](screenshots/4.png)
 
 ---
 
-### 5. Identify the Longest Movie
+### 5. Which directors have the highest number of titles on Netflix?
 ![Q5 Output](screenshots/5.png)
 
 ---
 
-### 6. Find Content Added in the Last 5 Years
+### 6.What percentage of Netflix content is meant for mature audiences?
 ![Q6 Output](screenshots/6.png)
 
 ---
 
-### 7. Find All Movies/TV Shows by a Specific Director
+### 7. What are the top 10 most common genres on Netflix?
 ![Q7 Output](screenshots/7.png)
 
 ---
 
-### 8. List TV Shows with More Than 5 Seasons
+### 8. Which actors appear most frequently in Netflix content?
 ![Q8 Output](screenshots/8.png)
 
 ---
 
-### 9. Count Content Items in Each Genre
+### 9. How many titles were added to Netflix each year?
 ![Q9 Output](screenshots/9.png)
 
 ---
 
-### 10. Find Top 5 Years with Highest Indian Content Releases
+### 10. Which countries dominate Movies vs TV Shows on Netflix?
 ![Q10 Output](screenshots/10.png)
 
 ---
 
-### 11. List All Documentary Movies
+### 11.  What is the average duration of movies on Netflix?
 ![Q11 Output](screenshots/11.png)
 
 ---
 
-### 12. Find Content Without a Director
+### 12. Which release year has the highest number of Netflix titles?
 ![Q12 Output](screenshots/12.png)
 
 ---
 
-### 13. Find Movies Featuring a Specific Actor in Last 10 Years
+### 13. Which Netflix titles belong to three or more genres?
 ![Q13 Output](screenshots/13.png)
 
 ---
 
-### 14. Top 10 Actors in Indian Movies
+### 14. Who are the top 5 directors by number of movies on Netflix?
 ![Q14 Output](screenshots/14.png)
 
 ---
 
-### 15. Categorize Content Based on Keywords
+### 15.  Which titles were added to Netflix more than 5 years after release?
 ![Q15 Output](screenshots/15.png)
 
 ## Findings and Conclusion
